@@ -14,7 +14,7 @@
 
 I build full-stack web apps, desktop software, and IoT systems, and I'm currently looking for a **Software Engineering / Full-Stack Development internship**.
 
-[Portfolio](https://github.com/alecxander567) · [Email](mailto:alecxanderespaldon21@email.com)
+[Portfolio](https://portfolio-website-eta-one-70.vercel.app/}}) · [Email](mailto:alecxanderespaldon21@email.com)
 
 </div>
 
@@ -26,17 +26,6 @@ I build full-stack web apps, desktop software, and IoT systems, and I'm currentl
 - **Mobile** - Cross-platform mobile experiences with React Native
 - **Desktop** - Native desktop software with Java and JavaFX, packaged as Windows installers
 - **IoT** - Real-time systems connecting embedded hardware (ESP32) to web backends
-
----
-
-## Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **Biometric Attendance System** | Coordinates ESP32 fingerprint devices in real time over WebSockets, with JWT auth, role-based access, and attendance validation (time windows, eligibility, duplicate prevention) | Python, FastAPI, React, TypeScript, PostgreSQL |
-| **StratRealms** | Desktop tactical strategy game inspired by Stratego: 8 factions, AI opponents, local Wi-Fi multiplayer, save/resume, and a public beta on itch.io | Java, JavaFX, SQLite |
-| **VaultPass** | Personal password manager with end-to-end AES-256-GCM encryption, PBKDF2 key derivation, and WebAuthn biometric login | Python, Django, React, PostgreSQL |
-| **GitStats** | Multi-tenant API that syncs GitHub activity, auto-categorizes repositories, and generates this very README, kept up to date with Celery | Python, Django, React, PostgreSQL, Firebase |
 
 ---
 
