@@ -1,14 +1,20 @@
 <div align="center">
 
-# {{user.name}}
+![GitHub Repos](https://img.shields.io/badge/Repos-78-blue) ![GitHub Stars](https://img.shields.io/badge/Stars-62-yellow) ![GitHub Forks](https://img.shields.io/badge/Forks-0-orange) ![GitHub Followers](https://img.shields.io/badge/Followers-56-brightgreen)
 
-{{user.bio}}
+</div>
+
+<div align="center">
+
+# EXPN
+
+
 
 **Aspiring Software Engineer** · BSIT student at St. Peter's College of Toril · Davao City, Philippines 🇵🇭
 
 I build full-stack web apps, desktop software, and IoT systems, and I'm currently looking for a **Software Engineering / Full-Stack Development internship**.
 
-[Portfolio](https://github.com/{{user.username}}) · [Email](mailto:alecxanderespaldon21@email.com)
+[Portfolio](https://github.com/alecxander567) · [Email](mailto:alecxanderespaldon21@email.com)
 
 </div>
 
@@ -91,14 +97,14 @@ I build full-stack web apps, desktop software, and IoT systems, and I'm currentl
 
 <div align="center">
 
-<img src="{{languages_card_url}}" alt="Top Languages" width="48%" /> <img src="{{stats_card_url}}" alt="GitHub Stats" width="48%" />
+<img src="https://gitstats-api-1i3g.onrender.com/api/readme-profile/readme-card/languages/?username=alecxander567" alt="Top Languages" width="48%" /> <img src="https://gitstats-api-1i3g.onrender.com/api/readme-profile/readme-card/stats/?username=alecxander567" alt="GitHub Stats" width="48%" />
 
 </div>
 
 <div align="center">
 
-From [{{user.username}}](https://github.com/{{user.username}})
+From [alecxander567](https://github.com/alecxander567)
 
-_Last updated: {{current_date}}_
+_Last updated: November 05, 2026_
 
 </div>
