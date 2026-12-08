@@ -97,6 +97,8 @@ I build full-stack web apps, desktop software, and IoT systems, and I'm currentl
 
 </div>
 
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alecxander567&layout=compact&theme=tokyonight" width="48%" />
+
 <div align="center">
 
 From [alecxander567](https://github.com/alecxander567)
