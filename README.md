@@ -1,6 +1,6 @@
 <div align="center">
 
-![GitHub Repos](https://img.shields.io/badge/Repos-78-blue) ![GitHub Stars](https://img.shields.io/badge/Stars-62-yellow) ![GitHub Forks](https://img.shields.io/badge/Forks-0-orange) ![GitHub Followers](https://img.shields.io/badge/Followers-56-brightgreen)
+![GitHub Repos](https://img.shields.io/badge/Repos-83-blue) ![GitHub Stars](https://img.shields.io/badge/Stars-62-yellow) ![GitHub Forks](https://img.shields.io/badge/Forks-0-orange) ![GitHub Followers](https://img.shields.io/badge/Followers-56-brightgreen)
 
 </div>
 
@@ -92,8 +92,17 @@ I build full-stack web apps, desktop software, and IoT systems, and I'm currentl
 
 <div align="center">
 
+<img src="{{languages_card_url}}" alt="Top Languages" width="48%" /> <img src="{{stats_card_url}}" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alecxander567&layout=compact&theme=tokyonight" width="48%" />
+
+</div>
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alecxander567&layout=compact&theme=tokyonight" width="48%" />
+
+<div align="center">
+
 From [alecxander567](https://github.com/alecxander567)
 
-_Last updated: November 05, 2026_
+_Last updated: December 08, 2026_
 
 </div>
