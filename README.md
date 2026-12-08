@@ -92,15 +92,6 @@ I build full-stack web apps, desktop software, and IoT systems, and I'm currentl
 
 <div align="center">
 
-<img src="{{languages_card_url}}" alt="Top Languages" width="48%" /> <img src="{{stats_card_url}}" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alecxander567&layout=compact&theme=tokyonight" width="48%" />
-
-</div>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alecxander567&layout=compact&theme=tokyonight" width="48%" />
-
-<div align="center">
-
 From [alecxander567](https://github.com/alecxander567)
 
 _Last updated: December 08, 2026_
