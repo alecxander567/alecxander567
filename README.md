@@ -1,20 +1,24 @@
 <div align="center">
 
-![GitHub Repos](https://img.shields.io/badge/Repos-83-blue) ![GitHub Stars](https://img.shields.io/badge/Stars-62-yellow) ![GitHub Forks](https://img.shields.io/badge/Forks-0-orange) ![GitHub Followers](https://img.shields.io/badge/Followers-56-brightgreen)
+<img src="https://gitstats-api-1i3g.onrender.com/api/readme-profile/readme-card/languages/?username=alecxander567" alt="Top Languages" width="48%" /> <img src="https://gitstats-api-1i3g.onrender.com/api/readme-profile/readme-card/stats/?username=alecxander567" alt="GitHub Stats" width="48%" />
 
 </div>
 
 <div align="center">
 
-# EXPN
+![GitHub Repos](https://img.shields.io/badge/Repos-89-blue) ![GitHub Stars](https://img.shields.io/badge/Stars-62-yellow) ![GitHub Forks](https://img.shields.io/badge/Forks-0-orange) ![GitHub Followers](https://img.shields.io/badge/Followers-57-brightgreen)
 
+</div>
 
+<div align="center">
 
-**Aspiring Software Engineer** · BSIT student at St. Peter's College of Toril · Davao City, Philippines 🇵🇭
+# Alecxander Espaldon
+
+**Aspiring Full-Stack Developer** · BSIT student at St. Peter's College of Toril · Davao City, Philippines 🇵🇭
 
 I build full-stack web apps, desktop software, and IoT systems, and I'm currently looking for a **Software Engineering / Full-Stack Development internship**.
 
-[Portfolio](https://portfolio-website-eta-one-70.vercel.app/}}) · [Email](mailto:alecxanderespaldon21@email.com)
+[Email](mailto:alecxanderespaldon21@email.com)
 
 </div>
 
@@ -32,6 +36,7 @@ I build full-stack web apps, desktop software, and IoT systems, and I'm currentl
 ## Tech Stack
 
 **Languages**
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -41,6 +46,7 @@ I build full-stack web apps, desktop software, and IoT systems, and I'm currentl
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
 **Frontend**
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -50,13 +56,15 @@ I build full-stack web apps, desktop software, and IoT systems, and I'm currentl
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
 **Backend**
+
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 
 **Databases & Cloud**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
@@ -65,6 +73,7 @@ I build full-stack web apps, desktop software, and IoT systems, and I'm currentl
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 
 **Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
@@ -82,27 +91,8 @@ I build full-stack web apps, desktop software, and IoT systems, and I'm currentl
 
 ---
 
-## GitHub Stats
-
 <div align="center">
 
-<img src="https://gitstats-api-1i3g.onrender.com/api/readme-profile/readme-card/languages/?username=alecxander567" alt="Top Languages" width="48%" /> <img src="https://gitstats-api-1i3g.onrender.com/api/readme-profile/readme-card/stats/?username=alecxander567" alt="GitHub Stats" width="48%" />
-
-</div>
-
-<div align="center">
-
-<img src="{{languages_card_url}}" alt="Top Languages" width="48%" /> <img src="{{stats_card_url}}" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alecxander567&layout=compact&theme=tokyonight" width="48%" />
-
-</div>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alecxander567&layout=compact&theme=tokyonight" width="48%" />
-
-<div align="center">
-
-From [alecxander567](https://github.com/alecxander567)
-
-_Last updated: December 08, 2026_
+_Last updated: December 27, 2026_
 
 </div>
