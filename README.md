@@ -1,11 +1,5 @@
 <div align="center">
 
-![GitHub Repos](https://img.shields.io/badge/Repos-89-blue) ![GitHub Stars](https://img.shields.io/badge/Stars-62-yellow) ![GitHub Forks](https://img.shields.io/badge/Forks-0-orange) ![GitHub Followers](https://img.shields.io/badge/Followers-57-brightgreen)
-
-</div>
-
-<div align="center">
-
 # EXPN
 
 **Aspiring Full-Stack Developer** · BSIT student at St. Peter's College of Toril · Davao City, Philippines 🇵🇭
@@ -88,14 +82,6 @@ I build full-stack web apps, desktop software, and IoT systems, and I'm currentl
 ## GitHub Stats
 
 <div align="center">
-
-<img src="https://gitstats-api-1i3g.onrender.com/api/readme-profile/readme-card/languages/?username=alecxander567" alt="Top Languages" width="48%" /> <img src="https://gitstats-api-1i3g.onrender.com/api/readme-profile/readme-card/stats/?username=alecxander567" alt="GitHub Stats" width="48%" />
-
-</div>
-
-<div align="center">
-
-<img src="https://gitstats-api-1i3g.onrender.com/api/readme-profile/readme-card/languages/?username=alecxander567" alt="Top Languages" width="48%" /> <img src="https://gitstats-api-1i3g.onrender.com/api/readme-profile/readme-card/stats/?username=alecxander567" alt="GitHub Stats" width="48%" />
 
 ![GitHub Repos](https://img.shields.io/badge/Repos-89-blue) ![GitHub Stars](https://img.shields.io/badge/Stars-62-yellow) ![GitHub Forks](https://img.shields.io/badge/Forks-0-orange) ![GitHub Followers](https://img.shields.io/badge/Followers-57-brightgreen)
 
