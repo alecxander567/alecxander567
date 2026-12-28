@@ -17,12 +17,10 @@ Open to **Full-Stack Development** opportunities.
 
 ## What I Do
 
-| Focus | Built With |
-| --- | --- |
-| **Web Applications** | TypeScript, React, Next.js, Django, FastAPI |
-| **Mobile Applications** | TypeScript, React Native |
-| **Desktop Software** | Java, JavaFX, packaged as Windows installers |
-| **Scripting & Tooling** | Python |
+- **Full-Stack Web Apps** - From user interface to API, database and deployment
+- **Mobile Apps** - Cross-platform apps from a single codebase
+- **Desktop Software** - Installable applications for Windows
+- **Automation** - Scripts and tools that take care of repetitive tasks
 
 ---
 
